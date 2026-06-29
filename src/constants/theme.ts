@@ -2,7 +2,7 @@ import {Platform} from 'react-native';
 
 export const colors = {
   wine: '#4b0009',
-  wineDark: '#260004',
+  wineDark: '#eee9eaff',
   wineSoft: 'rgba(75, 0, 9, 0.88)',
   gold: '#f6c21a',
   goldLight: '#fff46d',
