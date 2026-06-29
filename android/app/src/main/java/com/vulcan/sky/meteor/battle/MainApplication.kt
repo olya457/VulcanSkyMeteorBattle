@@ -1,4 +1,4 @@
-package com.vulcanskymeteorbattle
+package com.vulcan.sky.meteor.battle
 
 import android.app.Application
 import com.facebook.react.PackageList

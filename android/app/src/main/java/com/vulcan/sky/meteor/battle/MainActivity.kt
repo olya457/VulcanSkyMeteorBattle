@@ -1,4 +1,4 @@
-package com.vulcanskymeteorbattle
+package com.vulcan.sky.meteor.battle
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
