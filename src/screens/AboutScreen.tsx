@@ -23,7 +23,7 @@ export function AboutScreen({onOpenTab}: AboutScreenProps) {
   const share = () => {
     Share.share({
       message:
-        'Coyn Meteor Volcano Clash is an action arcade game where you control a powerful volcano and defend the world from falling meteors.',
+        'Meteor Storm Volcano is an action arcade game where you control a powerful volcano and defend the world from falling meteors.',
     });
   };
 
@@ -47,7 +47,7 @@ export function AboutScreen({onOpenTab}: AboutScreenProps) {
           />
           <View style={[styles.body, compact && styles.bodyCompact]}>
             <Text style={[styles.text, compact && styles.textCompact]}>
-              Coyn Meteor Volcano Clash is an action arcade game where you control
+              Meteor Storm Volcano is an action arcade game where you control
               a powerful volcano and defend the world from falling meteors. Shoot,
               upgrade your weapons, collect emblems, unlock volcano skins, and
               test your fate with a simple yes-or-no answer from the volcano
