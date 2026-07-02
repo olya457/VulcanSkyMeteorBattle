@@ -1,8 +1,8 @@
 import React from 'react';
-import {RootNavigator} from './src/navigation/RootNavigator';
+import {VulcanRouteForge} from './src/skyRoutes/VulcanRouteForge';
 
 function App(): React.JSX.Element {
-  return <RootNavigator />;
+  return <VulcanRouteForge />;
 }
 
 export default App;
